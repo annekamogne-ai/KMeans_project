@@ -13,7 +13,7 @@ The goal is to segment these households into meaningful subgroups using KMeans c
 In the first notebook:
 - I perform feature selection using trimmed variance
 - I apply Principal Component Analysis (PCA) to reduce 5 features into 2 dimensions
-- I visualize cluster differences using side-by-side bar charts
+- I visualize cluster differences using side-by-side bar chart
 
 ---
 
@@ -50,7 +50,6 @@ notebook/
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 - Deploy the dashboard as a web application
-- Experiment with other clustering methods (e.g., DBSCAN, Hierarchical Clustering)
 - Extend analysis to additional financial indicators
